@@ -1,0 +1,64 @@
+{
+  "name": "dsh-model-priority",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Model priority ordering with per-model enable switches, quota limits and automatic failover for DeepSeek Harness, plus a Codex-style reasoning-effort slider",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "model-routing",
+    "failover",
+    "quota",
+    "reasoning-effort"
+  ],
+  "icon": "icon.svg",
+  "license": "MIT",
+  "author": "ShanPoYang1 (https://github.com/ShanPoYang1)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShanPoYang1/dsh-model-priority.git"
+  },
+  "homepage": "https://github.com/ShanPoYang1/dsh-model-priority#readme",
+  "bugs": {
+    "url": "https://github.com/ShanPoYang1/dsh-model-priority/issues"
+  },
+  "scripts": {
+    "test": "node test/selftest.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
