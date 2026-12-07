@@ -15,14 +15,14 @@
   ],
   "icon": "icon.svg",
   "license": "MIT",
-  "author": "ShanPoYang1 (https://github.com/ShanPoYang1)",
+  "author": "sp-ayxy (https://github.com/sp-ayxy)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ShanPoYang1/dsh-model-priority.git"
+    "url": "git+https://github.com/sp-ayxy/dsh-model-priority.git"
   },
-  "homepage": "https://github.com/ShanPoYang1/dsh-model-priority#readme",
+  "homepage": "https://github.com/sp-ayxy/dsh-model-priority#readme",
   "bugs": {
-    "url": "https://github.com/ShanPoYang1/dsh-model-priority/issues"
+    "url": "https://github.com/sp-ayxy/dsh-model-priority/issues"
   },
   "scripts": {
     "test": "node test/selftest.mjs"

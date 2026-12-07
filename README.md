@@ -91,7 +91,7 @@ DSH 本身只能一个一个手动选模型。这个插件在它上面补了三�
 打开「设置 → 插件 → 添加插件」，输入：
 
 ```
-github:ShanPoYang1/dsh-model-priority
+github:sp-ayxy/dsh-model-priority
 ```
 
 装好后**完全退出并重新打开 DSH**，进任意会话，点输入框里的模型按钮就能看到效果。
@@ -99,7 +99,7 @@ github:ShanPoYang1/dsh-model-priority
 **方式二：命令行**
 
 ```sh
-dsh plugin --profile desktop add github:ShanPoYang1/dsh-model-priority
+dsh plugin --profile desktop add github:sp-ayxy/dsh-model-priority
 ```
 
 配置文件 `cordis.patch.yml` 会让它自动成为 profile 层的一部分，不需要手工改配置。

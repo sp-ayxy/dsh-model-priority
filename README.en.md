@@ -133,7 +133,7 @@ Supports the **DSH Desktop client (Windows / macOS)**.
 Open **Settings → Plugins → Add plugin** and enter:
 
 ```
-github:ShanPoYang1/dsh-model-priority
+github:sp-ayxy/dsh-model-priority
 ```
 
 After installing, **fully quit and reopen DSH**, open any conversation, and click the model button
@@ -142,7 +142,7 @@ in the chat box.
 **Option 2: the command line**
 
 ```sh
-dsh plugin --profile desktop add github:ShanPoYang1/dsh-model-priority
+dsh plugin --profile desktop add github:sp-ayxy/dsh-model-priority
 ```
 
 `cordis.patch.yml` makes the plugin part of the profile layer automatically — no manual config
